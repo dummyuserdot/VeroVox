@@ -1,0 +1,9 @@
+# Optional Caddy reverse proxy config for VeroVox LAN HTTPS
+# Replace 192.168.1.42 with your host machine's actual LAN IPv4 address.
+# Run with: caddy run --config scripts/https/Caddyfile.lan
+# Note: Caddy's internal CA must be trusted on each client device for zero warnings.
+
+https://192.168.1.42:3443, https://localhost:3443 {
+    tls internal
+    reverse_proxy 127.0.0.1:3000
+}

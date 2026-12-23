@@ -1,0 +1,6 @@
+{
+  "name": "VeroVox",
+  "description": "Offline-ready voice translation studio with real-time speech-to-speech interpretation, saved phrasebook, and local conversation history.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

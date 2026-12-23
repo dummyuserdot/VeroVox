@@ -1,0 +1,10 @@
+# VeroVox Optional Local AI Companion Dependencies (all open-source / local)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+
+# Optional stage packages (install what you intend to use):
+faster-whisper>=1.1.0
+argostranslate>=1.9.6
+piper-tts>=1.2.0
+webrtcvad-wheels>=2.0.14
